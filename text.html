@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+    p{
+        text-transform: capitalize;
+    }
+    </style>
+    <script>
+        function myString(str) {
+            var str = "Lorem, ipsum dolor sit amet consectetur adipisicing elit";
+        return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase()
+        console.log(str);
+    }
+    // console.log(myString("Lorem, ipsum dolor sit amet consectetur adipisicing elit"));
+
+    // wordSplit = str.split(" ");
+    // for(var i = 0; i < wordSplit.length; i++) {
+    //     var j = wordSplit[i].charAt(0).toUpperCase();
+    // }
+    // return wordSplit.join(" ");
+
+    //Capitalize 1st char of each word
+    function wordCaps(str) {
+        var newStr = str.toLowerCase().split(" ");
+        console.log(newStr);
+        for(var i =0; i< newStr.length; i++) {
+
+            newStr[i] = newStr[i].charAt(0).toUpperCase() + newStr[i].substring(1);
+            //console.log('To UpperCase What Happens with Substring- ', newStr[i] = newStr[i].charAt(0).toUpperCase() + newStr[i].substring(1));
+            //console.log('To UpperCase What Happens - ', newStr[i] = newStr[i].charAt(0).toUpperCase());
+        }
+        return newStr.join(" ");
+        //return console.log(newStr.join(" "));
+    }
+    console.log(wordCaps("I'm a little tea pot"));
+    </script>
+</head>
+<body>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi excepturi dolorum exercitationem, quo iure, sit voluptates pariatur suscipit harum nulla aliquam nobis impedit. Recusandae id quas vel, voluptate quisquam exercitationem!</p>
+</body>
+</html>

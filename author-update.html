@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>KM Portal - Author Update</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.0/normalize.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <!-- <nav class="navbar navbar-light navbar-static bg-danger" role="navigation">
+        <div class="container">
+            <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2 col-xlg-2">
+                <span class="navbar-toggler pull-xs-right" id="navbarSideButton">
+                    &#9776;
+                </span>
+                <a class="navbar-brand" href="#">KM Portal</a>
+            </div>
+            <div class="col-xs-8 col-sm-8 col-md-8 col-lg-8 col-xlg-8">
+                <input type="search" name="" class="form-control" id="headerSearch" placeholder="Search..." id="">
+                <div class="advanced-search float-right pt-1 mr-5">
+                    <a href="#">Advanced Search</a>
+                </div>
+            </div>
+            <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2 col-xlg-2">
+                <div class="login-details float-right">Last Login - 19:15</div>
+            </div>
+        </div>
+        <ul class="navbar-side" id="navbarSide">
+            <li class="navbar-side-item">
+                <i class="material-icons material-icon-size">
+                    home
+                </i>
+                <a href="index.html" class="side-link">Home</a>
+            </li>
+            <li class="navbar-side-item">
+                <i class="material-icons material-icon-size">
+                    assignment_ind
+                </i>
+                <a href="#" class="side-link">About</a>
+            </li>
+            <li class="navbar-side-item">
+                <i class="material-icons material-icon-size">
+                    perm_media
+                </i>
+                <a href="#" class="side-link">Templates</a>
+            </li>
+            <li class="navbar-side-item">
+                <i class="material-icons material-icon-size">
+                    publish
+                </i>
+                <a href="#" class="side-link">Upload Artifact</a>
+            </li>
+            <li class="navbar-side-item">
+                <i class="material-icons material-icon-size">
+                    insert_chart
+                </i>
+                <a href="#" class="side-link">Feedback</a>
+            </li>
+            <li class="navbar-side-item">
+                <i class="material-icons material-icon-size">
+                    help
+                </i>
+                <a href="#" class="side-link">Help</a>
+            </li>
+        </ul>
+        <div class="overlay"></div>
+    </nav> -->
+    <!-- Main Content -->
+    <div class="container mb-5">
+        <div class="row mt-5 mx-auto justify-content-center align-items-center">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 col-xlg-12">
+                <div class="card border-0 card-shadow shadow-sm mb-4">
+                    <div class="card-body">
+                        <h2 class="text-center mb-4 mt-2">Author Update Form</h2>
+                        <form novalidate action=" " id="needs-validation myForm" autocomplete="off" method="" onsubmit="recordSave()">
+                            <div class="row mx-auto justify-content-center">
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="authorName">Author Name</label>
+                                        <input type="text" class="form-control" name="author-name" id="author-name"
+                                            placeholder="Enter Author Name" autocomplete="off" required>
+                                            <div class="invalid-feedback float-right">Author name cannot be empty!!</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="department">Department Name</label>
+                                        <input type="text" class="form-control" name="department-name" id="department-name"
+                                            placeholder="Enter Department Name" required />
+                                            <div class="invalid-feedback">Department name cannot be empty!!</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mx-auto justify-content-center">
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="category">Category</label>
+                                        <select name="category" id="category" class="custom-select" required>
+                                            <option value="">Corporate</option>
+                                            <option value="1">One</option>
+                                            <option value="2">Two</option>
+                                            <option value="3">Three</option>
+                                        </select>
+                                        <div class="invalid-feedback">Select Category to proceed!!</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="bu">BU</label>
+                                        <select name="bu" id="bu" class="custom-select" required>
+                                            <option selected>Corporate</option>
+                                            <option value="1">One</option>
+                                            <option value="2">Two</option>
+                                            <option value="3">Three</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mx-auto justify-content-center">
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="date">Creation Date</label>
+                                        <input type="date" class="form-control" name="creation-date" id="creation-date"
+                                            placeholder="Select Date" required>
+                                            <div class="invalid-feedback">Select the date!!</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="status">Status</label>
+                                        <select name="status" id="status" class="custom-select" required>
+                                            <option selected>Accepted</option>
+                                            <option value="1">One</option>
+                                            <option value="2">Two</option>
+                                            <option value="3">Three</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mx-auto justify-content-center">
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="reviewer">Reviewer Name</label>
+                                        <input type="text" class="form-control" name="reviewer-name" id="reviewer-name"
+                                            placeholder="Enter Reviewer Name" required>
+                                            <div class="invalid-feedback">Reviewer name cannot be empty!!</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="viewDocument">View Document</label>
+                                        <input type="text" class="form-control" name="view-document" id="view-document"
+                                            placeholder="DOCUMENT_NAME">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mx-auto justify-content-center">
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="upload">Upload</label>
+                                        <div class="custom-file">
+                                            <input type="file" class="custom-file-input" name="validatedCustomFile" id="validatedCustomFile" reqired>
+                                            <label class="custom-file-label" for="validatedCustomFile">Choose file...</label>
+                                            <div class="invalid-feedback">Example invalid custom file feedback</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="comment">Comment</label>
+                                        <textarea class="form-control" name="comment" id="comment" cols="30" rows="2"
+                                            placeholder="Tell us what you feel!!"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mx-auto mt-2" style="width:250px">
+                                <button type="submit" class="btn btn-lg btn-dark shadow-sm" data-toggle="modal"
+                                    data-target="#myModalSubmit">SUBMIT</button>
+                                <button type="button" id="btn-confirm" class="btn btn-lg ml-2 btn-outline-dark shadow-sm"
+                                    data-toggle="modal" data-target="#myModal">CANCEL</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Cancel Modal -->
+        <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModal" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content card-shadow author-update-success">
+                    <div class="modal-header">
+                        <div class="close" data-dismiss="modal" aria-label="Close">
+                            <i class="material-icons">
+                                close
+                            </i>
+                        </div>
+                    </div>
+                    <div class="modal-body">
+                        <h5 class="text-center">Are you sure you want to cancel ?</h5 class="text-center">
+                    </div>
+                    <div class="modal-footer mx-auto">
+                        <button type="button" class="btn btn-dark">Yes</button>
+                        <button type="button" class="btn btn-outline-dark" data-dismiss="modal">No</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Save Confirm Modal -->
+         <div class="modal fade" id="myModalSubmit" tabindex="-1" role="dialog" aria-labelledby="myModalSubmit"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content card-shadow">
+                    <div class="modal-header">
+                        <div class="row succes-icon mx-auto">
+                            <i class="material-icons">
+                                check_circle
+                            </i>
+                        </div>
+                    </div>
+                    <div class="modal-body">
+                        <h5 class="text-center">Thanks</h5>
+                        <p class="text-center">Document Updated successfully!!</p>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </div>
+    <!-- Footer-->
+    <!-- <footer class="footer">
+        <div class="container">
+            <p class="text-center pt-2">Copyright &copy; Attra 2019.</p>
+        </div>
+    </footer> -->
+
+    <!-- Scripts -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+    <script src="scripts/script.js"></script>
+</body>
+
+</html>
